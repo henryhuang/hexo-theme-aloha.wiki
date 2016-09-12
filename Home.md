@@ -4,10 +4,11 @@ Aloha is a HEXO theme, it use Semantic UI.
 
 ## Usage
 
-## Config
+## Theme config
 
 ## Suggest
 
 ## TODO
 
-- support different theme, current theme named **Simple**
+- Multiple language support.
+- support different theme, current theme named **Simple**.
