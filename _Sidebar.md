@@ -1,3 +1,3 @@
 Home
-- [Aloha](#Aloha)
-- [TODO](#TODO)
+- [Aloha](#aloha)
+- [TODO](#todo)
