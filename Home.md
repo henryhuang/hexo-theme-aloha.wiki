@@ -7,7 +7,8 @@ Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 1. clone 
 
 	``` 
-	cd $YOUR_BLOG_ROOT_DIR
+	$ cd $YOUR_BLOG_ROOT_DIR
+
 	$ git clone https://github.com/henryhuang/hexo-theme-aloha.git themes/aloha
 	```
 
