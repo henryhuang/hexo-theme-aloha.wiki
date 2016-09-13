@@ -15,6 +15,8 @@ Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 
 	modify your site's configuration file **_config.yml**, set the **theme**'s value to **aloha**.
 
+## Site config
+
 ## Theme config
 
 > all the configuration content see [HERE](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
