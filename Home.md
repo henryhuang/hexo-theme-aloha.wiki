@@ -18,6 +18,38 @@ Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 
 ## Site config
 
+Aloha use following site's configuration file attribute
+
+- algolia
+
+	``` yml
+	algolia:
+	  applicationID: 'YOUR APPLICATION ID'
+	  apiKey: 'YOUR API KEY'
+	  indexName: 'YOUR INDEX NAME'
+	```
+	Algolia is a search engine that provide site inner search, you could read this blog [Hexo集成Algolia搜索插件](http://blog.naaln.com/2016/07/hexo-with-algolia/) to generate your above three values.
+	
+	If you config these algolia configuration, Aloha will add site inner search function to your site.
+
+- sidebar
+
+	``` yml
+	sidebar:
+	  bio: Programer / LOLer / Arsenaler
+	  avatar: /images/avatar.jpg
+	  subtitle: 程序员
+	  location: Shanghai
+	  social:
+	    github: https://github.com/henryhuang
+	    weibo: http://weibo.com/626242034
+	    twitter: 
+	```
+	
+	This section configure some attribute values about sidebar.
+	
+	You could see all of the presentations on the demo website. 
+
 ## Theme config
 
 > all the configuration content see [HERE](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
@@ -50,7 +82,11 @@ Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 	- icon: the icon class name, icon class name see [Here](http://semantic-ui.com/elements/icon.html).
 
 ## Suggest
+	
+If you have any suggests or issues, please add issues [there](https://github.com/henryhuang/hexo-theme-aloha/issues) .
 
+In addition, I need your help to improve Aloha, so I welcome your pull request!
+	
 ## TODO
 
 - Multiple language support.
