@@ -91,3 +91,4 @@ In addition, I need your help to improve Aloha, so I welcome your pull request!
 
 - Support more languages, there are **Simplified Chinese** and **English**.
 - support different theme, current theme named **Simple**.
+- SEO.
