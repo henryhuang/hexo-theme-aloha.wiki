@@ -18,7 +18,7 @@ Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 
 ## Site config
 
-Aloha use following site's configuration file attribute
+**Aloha** use following site's configuration file attribute
 
 - algolia
 
