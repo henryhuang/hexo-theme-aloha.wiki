@@ -1,6 +1,6 @@
 ## 概述
 
-**Aloha** 是一个HEXO主题，它使用[Semantic UI](http://semantic-ui.com/).
+**Aloha** 是一个HEXO主题，它使用[Semantic UI](http://semantic-ui.com/)。
 
 ## 用法
 
@@ -14,7 +14,7 @@
 
 2. 配置
 
-	修改你的站点配置文件**_config.yml**，将**theme**的值设置为**aloha**.
+	修改你的站点配置文件**_config.yml**，将**theme**的值设置为**aloha**。
 	
 ## 站点配置文件
 
@@ -75,12 +75,12 @@
 	```
 	
 	- name: 在语言配置文件中的菜单显示的字符串，如果配置文件没有提供这个值，**Aloha**将会直接显示菜单的名字（比如这里的Home）。
-	- value: 菜单元素的链接.
-	- icon: 图标的 class name, 图标 class name 可以看[这里](http://semantic-ui.com/elements/icon.html).
+	- value: 菜单元素的链接。
+	- icon: 图标的 class name, 图标 class name 可以看[这里](http://semantic-ui.com/elements/icon.html)。
 
 ## 建议
 	
-如果你有任何建议和问题，可以在[这里](https://github.com/henryhuang/hexo-theme-aloha/issues)添加issues.
+如果你有任何建议和问题，可以在[这里](https://github.com/henryhuang/hexo-theme-aloha/issues)添加issues。
 
 另外，欢迎你的pull request，Aloha的改进需要你的帮助。
 	
