@@ -1,6 +1,6 @@
 ## Overview
 
-Aloha is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
+**Aloha** is a HEXO theme, it use [Semantic UI](http://semantic-ui.com/).
 
 ## Usage
 
