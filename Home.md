@@ -77,7 +77,7 @@
       icon: home
 	```
 	
-	- name: the **key** of attribute in language configuration file, if config file does not provide the value for this key, Aloha will show the key.
+	- name: the **key** of attribute in language configuration file, if config file does not provide the value for this key, Aloha will show the key(like "homePage" of here).
 	- value: menu item's link.
 	- icon: the icon class name, icon class name see [Here](http://semantic-ui.com/elements/icon.html).
 
@@ -89,5 +89,5 @@ In addition, I need your help to improve Aloha, so I welcome your pull request!
 	
 ## TODO
 
-- Multiple language support.
+- Support more languages, there are **Simplified Chinese** and **English**.
 - support different theme, current theme named **Simple**.
