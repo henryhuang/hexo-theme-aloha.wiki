@@ -16,7 +16,7 @@
 
 	修改你的站点配置文件**_config.yml**，将**theme**的值设置为**aloha**.
 	
-## 站点配置
+## 站点配置文件
 
 **Aloha** 使用下面这些站点配置文件中的属性
 
@@ -45,30 +45,27 @@
 	    weibo: http://weibo.com/626242034
 	    twitter: 
 	```
-	
-	This section configure some attribute values about sidebar.
-	
-	You could see all of the presentations on the demo website. 
+	在这一部分需要配置和侧边栏相关的属性值，各个属性的展现形式可以看demo网站。
 
-## Theme config
+## 主题配置文件
 
-> all the configuration content see [HERE](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
+> 所有配置文件的内容可以看[这里](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
 
 - language
-
-	Site language supported list, about more you could see HEXO's official doc  [internationalization](https://hexo.io/docs/internationalization.html).
+	
+	值是站点所支持的语言列表，你可以在HEXO的官方文档[internationalization](https://hexo.io/docs/internationalization.html)中查看更多讲解。
 
 - theme
-
-	Choose Aloha's theme, it is **simple** by default.
 	
-	> I will provide a new theme for Aloha in the future.
+	选择一种**Aloha**的主题，默认值是**simple**。
+	
+	> 将会我会提供新的主题，暂时只有一种。
 
 - menu
 
-	Set the site's menu.
+	设置站点的菜单。
 	
-	a menu item contains three element, for example:
+	一个菜单元素包含三部分，比如：
 	
 	``` yml
 	 Home:
@@ -77,17 +74,17 @@
       icon: home
 	```
 	
-	- name: the **key** of attribute in language configuration file, if config file does not provide the value for this key, Aloha will show the key.
-	- value: menu item's link.
-	- icon: the icon class name, icon class name see [Here](http://semantic-ui.com/elements/icon.html).
+	- name: 在语言配置文件中的菜单显示的字符串，如果配置文件没有提供这个值，**Aloha**将会直接显示菜单的名字（比如这里的Home）。
+	- value: 菜单元素的链接.
+	- icon: 图标的 class name, 图标 class name 可以看[这里](http://semantic-ui.com/elements/icon.html).
 
-## Suggest
+## 建议
 	
-If you have any suggests or issues, please add issues [there](https://github.com/henryhuang/hexo-theme-aloha/issues) .
+如果你有任何建议和问题，可以在[这里](https://github.com/henryhuang/hexo-theme-aloha/issues)添加issues.
 
-In addition, I need your help to improve Aloha, so I welcome your pull request!
+另外，欢迎你的pull request，Aloha的改进需要你的帮助。
 	
 ## TODO
 
-- Multiple language support.
-- support different theme, current theme named **Simple**.
+- 多语言支持。
+- 支持多主题，当前的主图叫 **Simple**.
