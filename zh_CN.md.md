@@ -74,7 +74,7 @@
       icon: home
 	```
 	
-	- name: 在语言配置文件中的菜单显示的字符串，如果配置文件没有提供这个值，**Aloha**将会直接显示菜单的名字（比如这里的Home）。
+	- name: 在**语言配置文件**中的值的键，如果配置文件中没有提供这个键所对应的值，**Aloha**将会直接显示这个键（比如这里的homePage）。
 	- value: 菜单元素的链接。
 	- icon: 图标的 class name, 图标 class name 可以看[这里](http://semantic-ui.com/elements/icon.html)。
 
@@ -88,3 +88,4 @@
 
 - 支持更多的语言，当前只支持**简体中文**和**英文**。
 - 支持多主题，当前的主图叫 **Simple**。
+- SEO。
