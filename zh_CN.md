@@ -4,7 +4,7 @@
 
 ## 用法
 
-1. clone 
+1. ### clone 
 
 	``` 
 	$ cd $YOUR_BLOG_ROOT_DIR
@@ -12,7 +12,7 @@
 	$ git clone https://github.com/henryhuang/hexo-theme-aloha.git themes/aloha
 	```
 
-2. 配置
+2. ### 配置
 
 	修改你的站点配置文件**_config.yml**，将**theme**的值设置为**aloha**。
 	
@@ -20,7 +20,7 @@
 
 **Aloha** 使用下面这些站点配置文件中的属性
 
-- algolia
+- ### algolia
 
 	``` yml
 	algolia:
@@ -32,7 +32,7 @@
 	
 	如果你配好这三个值，**Aloha**将开启站内搜索的功能。
 	
-- sidebar
+- ### sidebar
 
 	``` yml
 	sidebar:
@@ -47,21 +47,30 @@
 	```
 	在这一部分需要配置和侧边栏相关的属性值，各个属性的展现形式可以看demo网站。
 
+- ### code highlight
+	
+	```yml
+	highlight:
+	  enable: true			＃true：开启高亮
+	  line_number: true		＃true：显示代码行号
+	```
+	**Aloha**使用的代码高亮和官方的一致。
+
 ## 主题配置文件
 
 > 所有配置文件的内容可以看[这里](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
 
-- language
+- ### language
 	
 	值是站点所支持的语言列表，你可以在HEXO的官方文档[internationalization](https://hexo.io/docs/internationalization.html)中查看更多讲解。
 
-- theme
+- ### theme
 	
 	选择一种**Aloha**的主题，默认值是**simple**。
 	
 	> 将会我会提供新的主题，暂时只有一种。
 
-- menu
+- ### menu
 
 	设置站点的菜单。
 	
