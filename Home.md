@@ -2,5 +2,5 @@
 - [English](en)
 - [简体中文](zh_CN)
 
-## Change Log
+## Changelog
 - [0.1.1](CHANGELOG_0.1.1)
