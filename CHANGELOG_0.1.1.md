@@ -1,3 +1,3 @@
 - 20160926
     + code highlight
-    + image popup
+    + post's images popup
