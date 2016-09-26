@@ -1,3 +1,3 @@
 - 20160926
-    + code highlight
-    + post's images popup
+    + 代码高亮
+    + 图片的点击弹出
