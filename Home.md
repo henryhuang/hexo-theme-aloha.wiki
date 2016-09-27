@@ -3,4 +3,5 @@
 - [简体中文](zh_CN)
 
 ## Changelog
-- [0.1.1](CHANGELOG_0.1.1)
+- See the right navigation bar
+- 看右边的导航栏
