@@ -58,11 +58,13 @@
 
 - ### Disqus
 
-``` yml
+	在站点配置文件中添加：
 
-disqus_shortname: 你的Disqus短名
+	``` yml
 
-```
+	disqus_shortname: 你的Disqus短名
+
+	```
 
 ## 主题配置文件
 
