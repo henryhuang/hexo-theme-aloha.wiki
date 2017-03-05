@@ -59,6 +59,16 @@
 	```
 	**Aloha** use code high light function which used for official.
 
+- ### Disqus
+
+	Add following to your site's config file:
+
+	``` yml
+
+	disqus_shortname: YOUR DISQUS SHORT NAME
+
+	```
+
 ## Theme config
 
 > all the configuration content see [HERE](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
