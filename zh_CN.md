@@ -56,6 +56,14 @@
 	```
 	**Aloha**使用的代码高亮和官方的一致。
 
+- ### Disqus
+
+``` yml
+
+disqus_shortname: 你的Disqus短名
+
+```
+
 ## 主题配置文件
 
 > 所有配置文件的内容可以看[这里](https://github.com/henryhuang/hexo-theme-aloha/blob/master/_config.yml), 
